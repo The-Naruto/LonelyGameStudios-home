@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LonelyGame — 独立游戏工作室</title>
+  <meta name="description" content="LonelyGame 是一家由一名独立开发者创立的游戏工作室。在孤独里，遇见另一个自己。">
+  <meta name="theme-color" content="#0a0c10">
+  <link rel="icon" type="image/png" href="./lg-logo.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body id="top">
+
+  <!-- ============ 页头 ============ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="LonelyGame 首页">
+        <span class="logo-badge">
+          <img src="./lg-logo.png" alt="LonelyGame 标志" width="512" height="512">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">LonelyGame</span>
+          <span class="brand-sub">独立游戏工作室</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#games">作品</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 首屏 ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+
+        <div class="hero-copy">
+          <p class="eyebrow">Independent Game Studio</p>
+          <h1 id="hero-title">
+            在孤独里，<br>
+            遇见<span class="grad">另一个自己</span>。
+          </h1>
+          <p class="lead">
+            LonelyGame 是一家由一个人撑起来的独立游戏工作室。
+            从构思、程序到美术与声音，全部自己完成——
+            没有会议室，只有想把世界做出来的那个念头。
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#games">查看作品</a>
+            <a class="btn btn-ghost" href="#about">了解工作室</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="logo-plate">
+            <img src="./lg-logo.png" alt="" width="512" height="512">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ 关于 ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="tag">About</p>
+          <h2 id="about-title">小到只有一个人，认真到不留余地</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              LonelyGame 目前由 <strong>1</strong> 个人组成。没有外包，没有层层评审，
+              所有决定都在一张桌子前完成。这意味着更慢的进度，也意味着每一处细节都是自己想做的样子。
+            </p>
+            <p>
+              我们相信好游戏不需要庞大的团队，需要的是一个愿意反复打磨的人。
+              正在制作的作品会在下方公布，在那之前，先把世界搭起来。
+            </p>
+
+            <ul class="skill-chips" aria-label="工作范围">
+              <li>游戏设计</li>
+              <li>关卡设计</li>
+              <li>程序开发</li>
+              <li>像素美术</li>
+              <li>UI / UX</li>
+              <li>音效与配乐</li>
+            </ul>
+          </div>
+
+          <ul class="stats">
+            <li class="stat">
+              <span class="stat-value">1</span>
+              <span class="stat-label">位开发者</span>
+            </li>
+            <li class="stat">
+              <span class="stat-value">100<span class="stat-unit">%</span></span>
+              <span class="stat-label">独立制作</span>
+            </li>
+            <li class="stat">
+              <span class="stat-value">∞</span>
+              <span class="stat-label">待实现的想法</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 产品 / 作品 ============ -->
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="tag">Games</p>
+          <h2 id="games-title">产品</h2>
+          <p class="section-desc">首个作品正在制作中，上线后会在下面逐一亮相。</p>
+        </div>
+
+        <!--
+          产品列表：暂留空。
+          以后每有一款游戏，复制一个 <li class="game-slot"> 结构（或改成 <li class="game-card">），
+          把 .slot-inner 里的占位内容换成封面图 + 名称 + 简介 + 链接即可。
+        -->
+        <ul class="games-grid" aria-label="产品列表">
+          <li class="game-slot">
+            <div class="slot-inner">
+              <span class="slot-dot" aria-hidden="true"></span>
+              <span class="slot-title">即将公布</span>
+              <span class="slot-meta">Coming Soon</span>
+            </div>
+          </li>
+          <li class="game-slot">
+            <div class="slot-inner">
+              <span class="slot-dot" aria-hidden="true"></span>
+              <span class="slot-title">即将公布</span>
+              <span class="slot-meta">Coming Soon</span>
+            </div>
+          </li>
+          <li class="game-slot">
+            <div class="slot-inner">
+              <span class="slot-dot" aria-hidden="true"></span>
+              <span class="slot-title">即将公布</span>
+              <span class="slot-meta">Coming Soon</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 联系 ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-card">
+          <div>
+            <p class="tag">Contact</p>
+            <h2 id="contact-title">想聊聊？直接写给我。</h2>
+            <p class="section-desc">
+              合作、发行、媒体采访，或者只是想说一句「期待你的游戏」——都欢迎。
+            </p>
+          </div>
+          <!-- 联系邮箱 -->
+          <a class="contact-mail" href="mailto:lonelygame@zohomail.com">lonelygame@zohomail.com</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">
+          <img src="./lg-logo.png" alt="" width="512" height="512" class="footer-logo">
+          LonelyGame
+        </span>
+        <p class="footer-slogan">在孤独里，遇见另一个自己。</p>
+      </div>
+      <span class="footer-copy">© 2026 LonelyGame. All rights reserved.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
