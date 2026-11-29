@@ -1,0 +1,6 @@
+# 工具缓存
+.opencode/
+
+# 系统文件
+Thumbs.db
+.DS_Store

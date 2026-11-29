@@ -9,6 +9,7 @@ LonelyGame 的静态单页官网，纯 HTML + CSS，无框架、无构建步骤�
 | `index.html` | 页面结构与文案 |
 | `styles.css` | 全部样式（深色主题、响应式、动效） |
 | `lg-logo.png` | 站点 logo（同时用作 favicon） |
+| `assets/` | 游戏截图：`hold-on-main.png`（封面/主菜单）、`hold-on-battle.png`（战斗）、`hold-on-start.png`（抽兵） |
 
 ## 本地预览
 
@@ -21,8 +22,9 @@ python -m http.server 8000
 
 ## 上线前需要改的地方
 
-1. **产品区**：搜索 `<!-- 产品列表`，把三个 `.game-slot` 占位块替换成真实的游戏卡片（封面图 + 名称 + 简介 + 链接）。
-2. **年份**：页脚的 `© 2026` 按需更新。
+1. **新增作品**：搜索 `<!-- 产品列表`，复制一个 `<li class="game-card">` 结构（封面图 + 标题 + 简介 + 标签 + 详情锚点）；再复制一份 `#hold-on` 详情区块，改 id、文案与截图。
+2. **游戏截图**：替换 `assets/` 下的图片时，同步修改 `<img>` 的 `alt`、`width/height` 与 `figcaption`。
+3. **年份**：页脚的 `© 2026` 按需更新。
 
 联系邮箱已配置为 `lonelygame@zohomail.com`（`href="mailto:..."` 与显示文字两处，如需更换请同时改这两处）。
 

@@ -118,37 +118,109 @@
         <div class="section-head">
           <p class="tag">Games</p>
           <h2 id="games-title">产品</h2>
-          <p class="section-desc">首个作品正在制作中，上线后会在下面逐一亮相。</p>
+          <p class="section-desc">目前有一款作品正在打磨，其余想法排队等着被做出来。</p>
         </div>
 
         <!--
-          产品列表：暂留空。
-          以后每有一款游戏，复制一个 <li class="game-slot"> 结构（或改成 <li class="game-card">），
-          把 .slot-inner 里的占位内容换成封面图 + 名称 + 简介 + 链接即可。
+          产品列表：每新增一款游戏，复制一个 <li class="game-card"> 结构并修改文案与链接，
+          占位卡 .game-slot 随新增作品向后移动或删除。
         -->
         <ul class="games-grid" aria-label="产品列表">
-          <li class="game-slot">
-            <div class="slot-inner">
-              <span class="slot-dot" aria-hidden="true"></span>
-              <span class="slot-title">即将公布</span>
-              <span class="slot-meta">Coming Soon</span>
+          <li class="game-card">
+            <a class="game-cover" href="#hold-on" aria-label="查看《坚守阵线》详情">
+              <img src="./assets/hold-on-main.png"
+                   alt="《坚守阵线》主菜单画面：HOLD ON，科幻几何战争"
+                   width="1920" height="1080" loading="lazy">
+              <span class="game-badge">开发中</span>
+            </a>
+            <div class="game-info">
+              <h3 class="game-title">坚守阵线</h3>
+              <p class="game-sub">Hold On · 科幻几何战争</p>
+              <p class="game-desc">
+                在 100×100 的战场上布下 16 种几何兵种，迎接从四边压来的 20 波敌军。
+              </p>
+              <ul class="game-tags">
+                <li>科幻</li>
+                <li>自动战斗</li>
+                <li>编队策略</li>
+                <li>Android</li>
+              </ul>
+              <a class="game-cta" href="#hold-on">查看详情 <span aria-hidden="true">→</span></a>
             </div>
           </li>
           <li class="game-slot">
             <div class="slot-inner">
               <span class="slot-dot" aria-hidden="true"></span>
-              <span class="slot-title">即将公布</span>
-              <span class="slot-meta">Coming Soon</span>
-            </div>
-          </li>
-          <li class="game-slot">
-            <div class="slot-inner">
-              <span class="slot-dot" aria-hidden="true"></span>
-              <span class="slot-title">即将公布</span>
+              <span class="slot-title">下一款作品</span>
               <span class="slot-meta">Coming Soon</span>
             </div>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <!-- ============ 作品详情：坚守阵线 ============ -->
+    <section class="section game-detail" id="hold-on" aria-labelledby="hold-on-title">
+      <div class="wrap">
+        <div class="detail-head">
+          <p class="tag">Featured Game</p>
+          <h2 id="hold-on-title">坚守阵线</h2>
+          <p class="detail-kicker">Hold On · 科幻几何战争 · 20 波防线</p>
+        </div>
+
+        <div class="detail-grid">
+          <div class="detail-shots">
+            <figure class="detail-shot">
+              <img src="./assets/hold-on-battle.png"
+                   alt="《坚守阵线》战斗画面：冷蓝色方阵在中央阵地迎击从边缘压来的暖色敌军"
+                   width="1920" height="1080" loading="lazy">
+              <figcaption>战斗画面 · 冷色为己方，暖色为敌方</figcaption>
+            </figure>
+            <figure class="detail-shot">
+              <img src="./assets/hold-on-start.png"
+                   alt="《坚守阵线》抽兵界面：从三张兵种卡片中选择一个，画面含激光堡垒、弹幕节点与轨道长矛"
+                   width="1920" height="1080" loading="lazy">
+              <figcaption>抽兵三选一 · 每波结束补充一个新兵种</figcaption>
+            </figure>
+          </div>
+
+          <div class="detail-copy">
+            <p class="detail-lead">
+              你指挥一组由线框与几何装甲构成的作战单元，守住地图中央那一小块部署区。
+              没有城堡，也没有城墙，只有一条不断被试探的防线。
+            </p>
+
+            <ul class="feature-list">
+              <li>
+                <h3>20 波，四边来袭</h3>
+                <p>敌军从战场四条边缘进入，来袭方向随波次从一面递增到四面。</p>
+              </li>
+              <li>
+                <h3>16 种几何兵种</h3>
+                <p>单位只由线、三角、圆、方等基本图形构成——形状即识别，颜色即阵营。</p>
+              </li>
+              <li>
+                <h3>三选一，逐波变强</h3>
+                <p>每波结束从三个兵种中选一个；第 3/6/9/12/15/18 波改为升级三选一。</p>
+              </li>
+              <li>
+                <h3>布阵之后，自动开打</h3>
+                <p>部署阶段拖拽方阵，战斗自动进行，可切换 1x / 2x / 5x 倍速。</p>
+              </li>
+            </ul>
+
+            <ul class="detail-meta">
+              <li><span>平台</span>Android</li>
+              <li><span>状态</span>开发中 · V2.0</li>
+              <li><span>语言</span>简体中文</li>
+            </ul>
+
+            <div class="cta-row">
+              <a class="btn btn-primary" href="mailto:lonelygame@zohomail.com">申请测试资格</a>
+              <a class="btn btn-ghost" href="#games">返回作品列表</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
