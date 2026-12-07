@@ -33,6 +33,32 @@
     </div>
   </header>
 
+  <!-- ============ 左侧浮动产品导航 ============ -->
+  <!-- 最上方「全部产品」跳到产品标签；其下列出各作品，跳到对应详情 -->
+  <aside class="side-nav" aria-label="产品导航">
+    <a class="side-nav-all" href="#games">
+      <span>全部产品</span>
+      <span class="side-nav-count">3</span>
+    </a>
+    <ul class="side-nav-list">
+      <li>
+        <a href="./hold_on/index.html">
+          <span class="side-nav-dot" aria-hidden="true"></span>坚守阵线
+        </a>
+      </li>
+      <li>
+        <a href="./fracture/index.html">
+          <span class="side-nav-dot" aria-hidden="true"></span>霓虹战争：破碎
+        </a>
+      </li>
+      <li>
+        <a href="./game-brick/web/index.html">
+          <span class="side-nav-dot" aria-hidden="true"></span>球球破阵
+        </a>
+      </li>
+    </ul>
+  </aside>
+
   <main>
 
     <!-- ============ 首屏 ============ -->
@@ -118,7 +144,7 @@
         <div class="section-head">
           <p class="tag">Games</p>
           <h2 id="games-title">产品</h2>
-          <p class="section-desc">目前有两款作品正在打磨，其余想法排队等着被做出来。</p>
+          <p class="section-desc">三款作品现已开放试玩，其余想法排队等着被做出来。</p>
         </div>
 
         <!--
@@ -127,11 +153,11 @@
         -->
         <ul class="games-grid" aria-label="产品列表">
           <li class="game-card">
-            <a class="game-cover" href="#hold-on" aria-label="查看《坚守阵线》详情">
+            <a class="game-cover" href="./hold_on/index.html" aria-label="查看《坚守阵线》详情">
               <img src="./hold_on/hold-on-main.png"
                    alt="《坚守阵线》主菜单画面：HOLD ON，科幻几何战争"
                    width="1920" height="1080" loading="lazy">
-              <span class="game-badge">开发中</span>
+              <span class="game-badge">已上线</span>
             </a>
             <div class="game-info">
               <h3 class="game-title">坚守阵线</h3>
@@ -146,17 +172,18 @@
                 <li>Android</li>
               </ul>
               <div class="game-actions">
-                <a class="game-cta" href="#hold-on">查看详情 <span aria-hidden="true">→</span></a>
+                <a class="game-cta" href="./hold_on/index.html">查看详情 <span aria-hidden="true">→</span></a>
+                <a class="game-play" href="https://tap.cn/lxHAePWZ7" target="_blank" rel="noopener">立即试玩</a>
                 <a class="game-privacy" href="./hold_on/privacy.html">隐私政策</a>
               </div>
             </div>
           </li>
           <li class="game-card">
-            <a class="game-cover" href="#fracture" aria-label="查看《霓虹战争：破碎》详情">
+            <a class="game-cover" href="./fracture/index.html" aria-label="查看《霓虹战争：破碎》详情">
               <img src="./fracture/fracture-home.png"
                    alt="《霓虹战争：破碎》主菜单画面：霓虹几何标题界面"
                    width="1920" height="1080" loading="lazy">
-              <span class="game-badge">开发中</span>
+              <span class="game-badge">已上线</span>
             </a>
             <div class="game-info">
               <h3 class="game-title">霓虹战争：破碎</h3>
@@ -171,8 +198,33 @@
                 <li>Android</li>
               </ul>
               <div class="game-actions">
-                <a class="game-cta" href="#fracture">查看详情 <span aria-hidden="true">→</span></a>
+                <a class="game-cta" href="./fracture/index.html">查看详情 <span aria-hidden="true">→</span></a>
+                <a class="game-play" href="https://tap.cn/lzgaPjzVL" target="_blank" rel="noopener">立即试玩</a>
                 <a class="game-privacy" href="./fracture/privacy.html">隐私政策</a>
+              </div>
+            </div>
+          </li>
+          <li class="game-card">
+            <a class="game-cover game-cover--portrait" href="./game-brick/web/index.html" aria-label="进入《球球破阵》游戏">
+              <img src="./game-brick/main.png"
+                   alt="《球球破阵》主画面：竖屏打砖块，底部挡板反弹主球轰碎方块阵"
+                   width="732" height="1302" loading="lazy">
+              <span class="game-badge">在线试玩</span>
+            </a>
+            <div class="game-info">
+              <h3 class="game-title">球球破阵</h3>
+              <p class="game-sub">Block Buster · 打砖块肉鸽</p>
+              <p class="game-desc">
+                移动底部挡板反弹主球，在竖屏场地里轰碎不断下压的方块阵；22 个技能、三选一升级，20 波后进入无尽模式。
+              </p>
+              <ul class="game-tags">
+                <li>打砖块</li>
+                <li>肉鸽</li>
+                <li>竖屏</li>
+                <li>网页版</li>
+              </ul>
+              <div class="game-actions">
+                <a class="game-cta" href="./game-brick/web/index.html">进入游戏 <span aria-hidden="true">→</span></a>
               </div>
             </div>
           </li>
@@ -184,146 +236,6 @@
             </div>
           </li>
         </ul>
-      </div>
-    </section>
-
-    <!-- ============ 作品详情：坚守阵线 ============ -->
-    <section class="section game-detail" id="hold-on" aria-labelledby="hold-on-title">
-      <div class="wrap">
-        <div class="detail-head">
-          <p class="tag">Featured Game</p>
-          <h2 id="hold-on-title">坚守阵线</h2>
-          <p class="detail-kicker">Hold On · 科幻几何战争 · 20 波防线</p>
-        </div>
-
-        <div class="detail-grid">
-          <div class="detail-shots">
-            <figure class="detail-shot">
-              <img src="./hold_on/hold-on-battle.png"
-                   alt="《坚守阵线》战斗画面：冷蓝色方阵在中央阵地迎击从边缘压来的暖色敌军"
-                   width="1920" height="1080" loading="lazy">
-              <figcaption>战斗画面 · 冷色为己方，暖色为敌方</figcaption>
-            </figure>
-            <figure class="detail-shot">
-              <img src="./hold_on/hold-on-start.png"
-                   alt="《坚守阵线》抽兵界面：从三张兵种卡片中选择一个，画面含激光堡垒、弹幕节点与轨道长矛"
-                   width="1920" height="1080" loading="lazy">
-              <figcaption>抽兵三选一 · 每波结束补充一个新兵种</figcaption>
-            </figure>
-          </div>
-
-          <div class="detail-copy">
-            <p class="detail-lead">
-              你指挥一组由线框与几何装甲构成的作战单元，守住地图中央那一小块部署区。
-              没有城堡，也没有城墙，只有一条不断被试探的防线。
-            </p>
-
-            <ul class="feature-list">
-              <li>
-                <h3>20 波，四边来袭</h3>
-                <p>敌军从战场四条边缘进入，来袭方向随波次从一面递增到四面。</p>
-              </li>
-              <li>
-                <h3>16 种几何兵种</h3>
-                <p>单位只由线、三角、圆、方等基本图形构成——形状即识别，颜色即阵营。</p>
-              </li>
-              <li>
-                <h3>三选一，逐波变强</h3>
-                <p>每波结束从三个兵种中选一个；第 3/6/9/12/15/18 波改为升级三选一。</p>
-              </li>
-              <li>
-                <h3>布阵之后，自动开打</h3>
-                <p>部署阶段拖拽方阵，战斗自动进行，可切换 1x / 2x / 5x 倍速。</p>
-              </li>
-            </ul>
-
-            <ul class="detail-meta">
-              <li><span>平台</span>Android</li>
-              <li><span>状态</span>开发中 · V2.0</li>
-              <li><span>语言</span>简体中文</li>
-            </ul>
-
-            <div class="cta-row">
-              <a class="btn btn-primary" href="mailto:lonelygame@zohomail.com">申请测试资格</a>
-              <a class="btn btn-ghost" href="#games">返回作品列表</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 作品详情：霓虹战争：破碎 ============ -->
-    <section class="section game-detail" id="fracture" aria-labelledby="fracture-title">
-      <div class="wrap">
-        <div class="detail-head">
-          <p class="tag">Featured Game</p>
-          <h2 id="fracture-title">霓虹战争：破碎</h2>
-          <p class="detail-kicker">Fracture · 几何射击 · 波次防线</p>
-        </div>
-
-        <div class="detail-grid">
-          <div class="detail-shots">
-            <figure class="detail-shot">
-              <img src="./fracture/fracture-battle.png"
-                   alt="《霓虹战争：破碎》战斗画面：品红玩家单位与青色几何敌人在霓虹战场交战"
-                   width="1920" height="1080" loading="lazy">
-              <figcaption>战斗画面 · 品红为你，青为敌，琥珀为敌弹</figcaption>
-            </figure>
-            <figure class="detail-shot">
-              <img src="./fracture/fracture-home.png"
-                   alt="《霓虹战争：破碎》主菜单画面"
-                   width="1920" height="1080" loading="lazy">
-              <figcaption>主菜单</figcaption>
-            </figure>
-            <figure class="detail-shot">
-              <img src="./fracture/fracture-fail.png"
-                   alt="《霓虹战争：破碎》失败结算画面"
-                   width="1920" height="1080" loading="lazy">
-              <figcaption>失败结算</figcaption>
-            </figure>
-          </div>
-
-          <div class="detail-copy">
-            <p class="detail-lead">
-              你是一枚三角形，体内铭刻着一道弧。敌人天生体内有圆——击碎它们，让弧随成长一点点填满。
-              在霓虹几何的战场里，走位即瞄准，每一击都在敌身上留下裂纹，最后一击把它炸成保留原边角的碎片。
-            </p>
-
-            <ul class="feature-list">
-              <li>
-                <h3>射击 · 碎裂</h3>
-                <p>每一击都在敌人几何结构上留下永久裂纹，最后一击将其炸成保留原边角的碎片。</p>
-              </li>
-              <li>
-                <h3>三选一，逐波变强</h3>
-                <p>每波清场后从火力 / 生存 / 机动 / 伙伴四类中三选一，构筑你的输出与手感。</p>
-              </li>
-              <li>
-                <h3>僚机环绕</h3>
-                <p>在玩家周围环形轨道增加僚机，自动协战；僚机有生命值、可被摧毁。</p>
-              </li>
-              <li>
-                <h3>弱者与馈赠</h3>
-                <p>灰白的弱者不攻击，接触可给予 +2 最大生命 / +2 攻击力的固定增益。</p>
-              </li>
-              <li>
-                <h3>Boss 与冷结局</h3>
-                <p>直面多阶段 Boss，击杀瞬间慢放；终局以一次冷峻的僚机终结收束。</p>
-              </li>
-            </ul>
-
-            <ul class="detail-meta">
-              <li><span>平台</span>Android</li>
-              <li><span>状态</span>开发中 · V3.0</li>
-              <li><span>语言</span>简体中文</li>
-            </ul>
-
-            <div class="cta-row">
-              <a class="btn btn-primary" href="mailto:lonelygame@zohomail.com">申请测试资格</a>
-              <a class="btn btn-ghost" href="#games">返回作品列表</a>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 

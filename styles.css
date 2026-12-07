@@ -626,6 +626,31 @@ h1 {
   background: rgba(108, 198, 255, 0.06);
 }
 
+/* 卡片上的「立即试玩」入口 */
+.game-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-dk);
+  background: var(--accent);
+  box-shadow: 0 8px 20px -12px rgba(108, 198, 255, 0.9);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-play:hover,
+.game-play:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px -12px rgba(108, 198, 255, 0.95);
+}
+
+/* 竖屏封面：固定裁切窗口并上偏，保留标题区域，避免竖图撑高卡片 */
+.game-cover--portrait { aspect-ratio: 16 / 9; }
+.game-cover--portrait img { object-fit: cover; object-position: center 20%; }
+
 /* 未发布的占位条 */
 .game-slot {
   position: relative;
@@ -847,6 +872,106 @@ h1 {
   border-radius: 6px;
   background: #fff;
   object-fit: contain;
+}
+
+/* ---------- 左侧浮动产品导航 ---------- */
+.side-nav {
+  position: fixed;
+  left: 18px;
+  top: 50%;
+  z-index: 40;
+  width: 172px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(14, 18, 24, 0.78);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 24px 50px -34px rgba(0, 0, 0, 0.95);
+  transform: translateY(-50%);
+}
+
+.side-nav-all {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: var(--text);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.side-nav-all:hover,
+.side-nav-all:focus-visible {
+  background: rgba(108, 198, 255, 0.1);
+  color: var(--accent);
+}
+
+.side-nav-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(108, 198, 255, 0.14);
+}
+
+.side-nav-list {
+  display: grid;
+  gap: 2px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.side-nav-list a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.side-nav-list a:hover,
+.side-nav-list a:focus-visible {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  transform: translateX(2px);
+}
+
+.side-nav-dot {
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px rgba(108, 198, 255, 0.8);
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.side-nav-list a:hover .side-nav-dot,
+.side-nav-list a:focus-visible .side-nav-dot { opacity: 1; }
+
+/* 宽屏：为固定侧栏让出左侧空间；窄屏隐藏侧栏，沿用顶部导航 */
+@media (min-width: 1200px) {
+  body { padding-left: 208px; }
+}
+
+@media (max-width: 1199px) {
+  .side-nav { display: none; }
 }
 
 /* ---------- 响应式 ---------- */
